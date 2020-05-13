@@ -7,7 +7,7 @@ hulisang edited this page on 13 Mar · 1 revision
 没有CDN的域名或者ip;端口（外部链接的);AlterId;协议层;;额外参数(path=/xxxxx|host=xxxx.win|inside_port=10550这个端口内部监听))
 
 // ws 示例
-xxxxx.com;10550;16;ws;;path=/xxxxx|host=oxxxx.com
+`xxxxx.com;10550;16;ws;;path=/xxxxx|host=oxxxx.com`
 
 // ws + tls (Caddy 提供)
 xxxxx.com;0;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550
