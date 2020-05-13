@@ -6,21 +6,21 @@ hulisang edited this page on 13 Mar · 1 revision
 
 没有CDN的域名或者ip;端口（外部链接的);AlterId;协议层;;额外参数(path=/xxxxx|host=xxxx.win|inside_port=10550这个端口内部监听))
 
-`// ws 示例`
-`xxxxx.com;10550;16;ws;;path=/xxxxx|host=oxxxx.com`
+// ws 示例
+xxxxx.com;10550;16;ws;;path=/xxxxx|host=oxxxx.com
 
-`// ws + tls (Caddy 提供)`
-`xxxxx.com;0;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550`
-`xxxxx.com;;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550`
+// ws + tls (Caddy 提供)
+xxxxx.com;0;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550
+xxxxx.com;;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550
 
 
 
-`// nat🐔 ws 示例`
-`xxxxx.com;11120;16;ws;;path=/xxxxx|host=oxxxx.com`
+// nat🐔 ws 示例
+xxxxx.com;11120;16;ws;;path=/xxxxx|host=oxxxx.com
 
-`// nat🐔 ws + tls (Caddy 提供)`
-`xxxxx.com;0;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550|outside_port=11120`
-`xxxxx.com;;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550|outside_port=11120`
+// nat🐔 ws + tls (Caddy 提供)
+xxxxx.com;0;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550|outside_port=11120
+    xxxxx.com;;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550|outside_port=11120
 目前的逻辑是
 
 如果为外部链接的端口是0或者不填，则默认监听本地127.0.0.1:inside_port
