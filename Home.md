@@ -7,7 +7,7 @@
     chmod +x install.sh && \
     bash install.sh
 
-hulisang edited this page on 13 Mar · 1 revision
+
 这里面板设置是节点类型v2ray, 普通端口。 v2ray的API接口默认是2333
 
 支持 tcp,kcp、ws+(tls 由镜像 Caddy或者ngnix 提供,默认是443接口哦)。或者自己调整。
