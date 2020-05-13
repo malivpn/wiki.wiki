@@ -20,7 +20,7 @@ xxxxx.com;11120;16;ws;;path=/xxxxx|host=oxxxx.com
 
 // nat🐔 ws + tls (Caddy 提供)
 xxxxx.com;0;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550|outside_port=11120
-    xxxxx.com;;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550|outside_port=11120
+> xxxxx.com;;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550|outside_port=11120
 目前的逻辑是
 
 如果为外部链接的端口是0或者不填，则默认监听本地127.0.0.1:inside_port
