@@ -40,17 +40,17 @@
 Nat🐔，如果要用ws+tls，则需要使用outside_port=xxx，php后端会生成订阅时候，使用outside_port覆盖port部分。 outside_port是内部映射端口， 建议内网和外网的两个端口数值一致。 
 #### tcp 配置：
     xxxxx.com;非0;16;tcp;;
-kcp 支持所有 v2ray 的 type：
+#### kcp 支持所有 v2ray 的 type：
 
-none: 默认值，不进行伪装，发送的数据是没有特征的数据包。
+#### none: 默认值，不进行伪装，发送的数据是没有特征的数据包。
     xxxxx.com;非0;16;kcp;noop;
-srtp: 伪装成 SRTP 数据包，会被识别为视频通话数据（如 FaceTime）。
+#### srtp: 伪装成 SRTP 数据包，会被识别为视频通话数据（如 FaceTime）。
     xxxxx.com;非0;16;kcp;srtp;
-utp: 伪装成 uTP 数据包，会被识别为 BT 下载数据。
+#### utp: 伪装成 uTP 数据包，会被识别为 BT 下载数据。
     xxxxx.com;非0;16;kcp;utp;
-wechat-video: 伪装成微信视频通话的数据包。
+#### wechat-video: 伪装成微信视频通话的数据包。
     xxxxx.com;非0;16;kcp;wechat-video;
-dtls: 伪装成 DTLS 1.2 数据包。
+#### dtls: 伪装成 DTLS 1.2 数据包。
     xxxxx.com;非0;16;kcp;dtls;
-wireguard: 伪装成 WireGuard 数据包(并不是真正的 WireGuard 协议) 。
+#### wireguard: 伪装成 WireGuard 数据包(并不是真正的 WireGuard 协议) 。
     xxxxx.com;非0;16;kcp;wireguard;
