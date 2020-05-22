@@ -34,7 +34,7 @@
 
 #### 目前的逻辑是:
 
-如果为外部链接的端口是0或者不填，则默认监听本地127.0.0.1:inside_port
+### 如果为外部链接的端口是0或者不填，则默认监听本地127.0.0.1:inside_port
 如果外部端口设定不是 0或者空，则监听 0.0.0.0:外部设定端口，此端口为所有用户的单端口，此时 inside_port 弃用。
 默认使用 Caddy 镜像来提供 tls，控制代码不会生成 tls 相关的配置。Caddyfile 可以在Docker/Caddy_V2ray文件夹里面找到。
 Nat🐔，如果要用ws+tls，则需要使用outside_port=xxx，php后端会生成订阅时候，使用outside_port覆盖port部分。 outside_port是内部映射端口， 建议内网和外网的两个端口数值一致。 
